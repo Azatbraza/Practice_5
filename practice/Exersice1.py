@@ -44,7 +44,7 @@ def replace_symbols(s):
 def snake_to_camel(s):
     return re.sub(r"_([a-z])", lambda m: m.group(1).upper(), s)
 
-# 8. split string at uppercase letters
+# 8. 
 def split_at_uppercase(s):
     return re.split(r"(?=[A-Z])", s)
 
@@ -59,12 +59,15 @@ def camel_to_snake(s):
 # Example tests
 if name == "main":
     print(match_a_b0("abbb"))
+    print(match_a_b0("aabbbb")
     print(match_a_b23("abb"))
-    print(find_lowercase_underscore("hello_world test_case"))
-    print(find_capital_words("Hello World Python"))
+    print(match_a_b23("abbaa")
+    print(find_lowercase_underscore("hello_world testik_mestik"))
+    print(find_capital_words("Hello World python"))
     print(match_a_any_b("a123b"))
+    print(match_a_any_b("aabbbc")
     print(replace_symbols("Hello, world. Python"))
     print(snake_to_camel("hello_world_test"))
-    print(split_at_uppercase("HelloWorldPython"))
+    print(split_at_uppercase("HelloWorldKazakhstan"))
     print(insert_spaces("HelloWorldPython"))
-    print(camel_to_snake("helloWorldTest"))
+    print(camel_to_snake("helloWorldTestik"))
