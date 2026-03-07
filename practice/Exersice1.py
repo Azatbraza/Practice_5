@@ -38,7 +38,8 @@ def match_a_any_b(s):
 
 # 6. 
 def replace_symbols(s):
-    return re.sub(r"[ ,\.]", ":", s)
+    res =  re.sub(r"[ ,\.]", ":", s)
+    print(res)
 
 # 7. 
 def snake_to_camel(s):
@@ -59,15 +60,15 @@ def camel_to_snake(s):
 # Example tests
 if name == "main":
     print(match_a_b0("abbb"))
-    print(match_a_b0("aabbbb")
+    print(match_a_b0("aabbbb"))
     print(match_a_b23("abb"))
     print(match_a_b23("abbaa")
     print(find_lowercase_underscore("hello_world testik_mestik"))
     print(find_capital_words("Hello World python"))
     print(match_a_any_b("a123b"))
     print(match_a_any_b("aabbbc")
-    print(replace_symbols("Hello, world. Python"))
+    print(replace_symbols("Aza,braza has 13. dollars"))
     print(snake_to_camel("hello_world_test"))
     print(split_at_uppercase("HelloWorldKazakhstan"))
     print(insert_spaces("HelloWorldPython"))
-    print(camel_to_snake("helloWorldTestik"))
+    print(camel_to_snake("TheLasttesttt))
