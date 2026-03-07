@@ -1,33 +1,46 @@
-# 1. 'a' followed by zero or more 'b'
+# 1. 
 def match_a_b0(s):
     pattern = r"ab*"
-    return bool(re.fullmatch(pattern, s))
+    if re.fullmatch(pattern,s):
+        print("Match")
+    else:
+        print("Not match")
+    
 
-# 2. 'a' followed by two to three 'b'
+# 2. 
 def match_a_b23(s):
     pattern = r"ab{2,3}"
-    return bool(re.fullmatch(pattern, s))
+    if re.fullmatch(pattern,s):
+        print("Match")
+    else:
+        print("Not match")
+    
 
-# 3. sequences of lowercase letters joined with underscore
+# 3. 
 def find_lowercase_underscore(s):
     pattern = r"[a-z]+_[a-z]+"
-    return re.findall(pattern, s)
+    result = re.findall(pattern, s)
+    print(result)
 
-# 4. one uppercase letter followed by lowercase letters
+# 4.
 def find_capital_words(s):
     pattern = r"[A-Z][a-z]+"
-    return re.findall(pattern, s)
+    res =  re.findall(pattern, s)
+    print(res)
 
-# 5. 'a' followed by anything ending in 'b'
+# 5. 
 def match_a_any_b(s):
     pattern = r"a.*b$"
-    return bool(re.match(pattern, s))
+    if re.match(pattern,s):
+        print("Match")
+    else:
+        print("Not match")
 
-# 6. replace space, comma, or dot with colon
+# 6. 
 def replace_symbols(s):
     return re.sub(r"[ ,\.]", ":", s)
 
-# 7. snake_case → camelCase
+# 7. 
 def snake_to_camel(s):
     return re.sub(r"_([a-z])", lambda m: m.group(1).upper(), s)
 
@@ -35,11 +48,11 @@ def snake_to_camel(s):
 def split_at_uppercase(s):
     return re.split(r"(?=[A-Z])", s)
 
-# 9. insert spaces between words starting with capital letters
+# 9. 
 def insert_spaces(s):
     return re.sub(r"([A-Z])", r" \1", s).strip()
 
-# 10. camelCase → snake_case
+# 10. 
 def camel_to_snake(s):
     return re.sub(r"([A-Z])", r"_\1", s).lower()
 
